@@ -1,4 +1,4 @@
-# certified-pit-slopes
+# CertiSlope
 
 **Certified chance-constrained design of open-pit slopes: rigorous limit-analysis bounds on random groundwater scenarios**
 
@@ -69,7 +69,7 @@ space, one computed groundwater state, lower bounds of one design over
 ## Repository layout
 
 ```
-certified-pit-slopes/
+certislope/
 ├── pipeline/                 the study code, as run on the cluster
 │   ├── pit_model.py          geometry, materials, meshes
 │   ├── pit_population_v2.py  scenario generator (KL fields, storms)
@@ -110,8 +110,8 @@ as `<PYTHON_ENV>` and `<DEPS_DIR>`. They are listed in
 Python 3.9 or later. With pip:
 
 ```bash
-git clone https://github.com/earthai-tech/certified-pit-slopes.git
-cd certified-pit-slopes
+git clone https://github.com/earthai-tech/certislope.git
+cd certislope
 python -m pip install -r requirements.txt
 ```
 
@@ -119,7 +119,7 @@ or with conda:
 
 ```bash
 conda env create -f environment.yml
-conda activate certified-pit-slopes
+conda activate certislope
 ```
 
 ## Getting the data
@@ -132,7 +132,7 @@ results, the run ledger and the data behind every figure. Download and
 unpack it either into `data/` at the repository root:
 
 ```
-certified-pit-slopes/
+certislope/
 └── data/
     ├── data/       population, case results, certification, ...
     ├── figures/    plotting data
@@ -270,4 +270,4 @@ The code is released under the [MIT licence](LICENSE). The data in the
 Zenodo record are under CC BY 4.0.
 
 Questions, bug reports and suggestions are welcome through
-[GitHub issues](https://github.com/earthai-tech/certified-pit-slopes/issues).
+[GitHub issues](https://github.com/earthai-tech/certislope/issues).

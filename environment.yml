@@ -1,4 +1,4 @@
-name: certified-pit-slopes
+name: certislope
 channels:
   - conda-forge
 dependencies:

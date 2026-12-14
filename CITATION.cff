@@ -5,7 +5,7 @@ version: "1.0"
 date-released: "2026-12-12"
 doi: "10.5281/zenodo.25116109"
 license: MIT
-repository-code: "https://github.com/earthai-tech/certified-pit-slopes"
+repository-code: "https://github.com/earthai-tech/certislope"
 authors:
   - family-names: Kouadio
     given-names: Kouao Laurent
