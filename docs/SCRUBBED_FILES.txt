@@ -1,0 +1,28 @@
+Files in which cluster paths, user or node names were replaced by
+placeholders (<RUN_DIR>, <DEPS_DIR>, <PYTHON_ENV>, <USER>, <NODE>, ...).
+Their SHA256 therefore differs from the value in the run ledger (RUNS_v3.md in the Zenodo record); all other
+files are byte-identical to the files that were run.
+
+pipeline/bishop/bishop_v3.sbatch
+pipeline/fix_nan/hpc/main_v3.sbatch
+pipeline/fix_nan/hpc/refine_v3.sbatch
+pipeline/fix_strict/hpc/audit_coarse.sbatch
+pipeline/fix_strict/hpc/main_v3.sbatch
+pipeline/fix_strict/hpc/refine_v3.sbatch
+pipeline/fix_strict/hpc/ubtest.sh
+pipeline/hpc/main_v3.sbatch
+pipeline/hpc/refine_v3.sbatch
+pipeline/pilot_v3.sbatch
+data/cases_audit_strict_refined/v3_d12_s015_refined.json
+data/cases_audit_strict_refined/v3_d13_s015_refined.json
+data/cases_audit_strict_refined/v3_d14_s036_refined.json
+data/cases_audit_strict_refined/v3_d15_s098_refined.json
+data/cases_audit_strict_refined/v3_d15_s099_refined.json
+data/cases_audit_strict_refined/v3_d15_s109_refined.json
+data/cases_audit_strict_refined/v3_d15_s110_refined.json
+data/cases_audit_strict_refined/v3_d15_s117_refined.json
+data/cases_audit_strict_refined/v3_d15_s119_refined.json
+figures/fig03_heave_scenarios.py
+figures/fig_bishop.py
+figures/fig_hydraulics.py
+figures/fig_verification.py

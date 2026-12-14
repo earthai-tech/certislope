@@ -1,0 +1,9 @@
+# Versions used for the cluster runs; the figures were also produced
+# with older releases (see README).
+numpy>=1.26
+scipy>=1.10
+clarabel>=0.11.1
+shapely>=2.0
+triangle>=20250106
+pandas>=2.1
+matplotlib>=3.5

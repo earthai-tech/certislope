@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Certified chance-constrained design of open-pit slopes using limit-analysis bounds: code and data"
+version: "1.0"
+date-released: "2026-12-12"
+doi: "10.5281/zenodo.25116109"
+license: MIT
+repository-code: "https://github.com/earthai-tech/certified-pit-slopes"
+authors:
+  - family-names: Kouadio
+    given-names: Kouao Laurent
+    orcid: "https://orcid.org/0000-0001-7259-7254"
+    affiliation: "Institut National Polytechnique Félix Houphouët-Boigny (INP-HB)"
+  - family-names: Koffi
+    given-names: Berenger
+    orcid: "https://orcid.org/0000-0002-4835-2975"
+    affiliation: "Institut National Polytechnique Félix Houphouët-Boigny (INP-HB)"
+  - family-names: "N'Dri"
+    given-names: Koffi Alexis
+    affiliation: "Institut National Polytechnique Félix Houphouët-Boigny (INP-HB)"
+  - family-names: Okaingni
+    given-names: Jean-Claude
+    affiliation: "Institut National Polytechnique Félix Houphouët-Boigny (INP-HB)"
+  - family-names: Gnoleba
+    given-names: "Serge Pacôme Déguine"
+    affiliation: "Direction Régionale des Mines et de la Géologie de Yamoussoukro"
+keywords:
+  - open-pit slope stability
+  - finite-element limit analysis
+  - chance-constrained design
+  - unsaturated groundwater flow
+  - random fields

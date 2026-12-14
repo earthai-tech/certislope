@@ -1,0 +1,4 @@
+# Keep files byte-identical to the versions that ran (hashes in the run ledger).
+* text=auto eol=lf
+*.npz binary
+*.png binary
