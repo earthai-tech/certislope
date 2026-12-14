@@ -68,6 +68,9 @@ space, one computed groundwater state, lower bounds of one design over
 
 ## Repository layout
 
+<details>
+<summary><b>Show the folder tree</b></summary>
+
 ```
 certislope/
 ├── pipeline/                 the study code, as run on the cluster
@@ -105,6 +108,8 @@ job scripts in which cluster paths were replaced by placeholders such
 as `<PYTHON_ENV>` and `<DEPS_DIR>`. They are listed in
 [`docs/SCRUBBED_FILES.txt`](docs/SCRUBBED_FILES.txt).
 
+</details>
+
 ## Installation
 
 Python 3.9 or later. With pip:
@@ -115,12 +120,15 @@ cd certislope
 python -m pip install -r requirements.txt
 ```
 
-or with conda:
+<details>
+<summary><b>Install with conda instead</b></summary>
 
 ```bash
 conda env create -f environment.yml
 conda activate certislope
 ```
+
+</details>
 
 ## Getting the data
 
@@ -129,7 +137,11 @@ The data live in the Zenodo record
 It holds the scenario population, the result of every design–scenario
 pair, the certification tables, the Bishop comparison, the verification
 results, the run ledger and the data behind every figure. Download and
-unpack it either into `data/` at the repository root:
+unpack it into `data/` at the repository root, or anywhere else and
+set `DATA_DIR` (default `./data`).
+
+<details>
+<summary><b>Expected folder structure and <code>DATA_DIR</code></b></summary>
 
 ```
 certislope/
@@ -139,17 +151,27 @@ certislope/
     └── RUNS_v3.md  run ledger with job ids and hashes
 ```
 
-or anywhere else, then point to it:
+To keep the data elsewhere:
 
 ```bash
 export DATA_DIR=/path/to/unpacked/zenodo/record   # PowerShell: $env:DATA_DIR = "..."
 ```
 
-`DATA_DIR` defaults to `./data`.
+
+</details>
 
 ## Quick start (laptop)
 
-**Redraw the figures** (seconds each):
+After installing and unpacking the data into `data/` (sections above),
+one figure takes two commands:
+
+```bash
+cd certislope/figures
+python fig02_lbcert_designs.py    # writes PDF, SVG, EPS and PNG
+```
+
+<details>
+<summary><b>Redraw the figures (seconds each)</b></summary>
 
 ```bash
 cd figures
@@ -158,8 +180,13 @@ python fig02_lbcert_designs.py       # design verdicts
 python fig_bishop.py                 # Bishop vs certified bounds
 ```
 
-**Recompute the certification** from the stored case results (about a
-minute). The output is identical to `data/data/lbcert_20261212/`:
+</details>
+
+
+<details>
+<summary><b>Recompute the certification (about a minute)</b></summary>
+
+From the stored case results. The output is identical to `data/data/lbcert_20261212/`:
 
 ```bash
 D=${DATA_DIR:-$PWD/data}/data
@@ -170,7 +197,13 @@ python lb_cert.py --main $D/cases_main \
   --out lbcert_out
 ```
 
-**Run one design–scenario pair** from scratch. This takes minutes to a
+</details>
+
+
+<details>
+<summary><b>Run one design–scenario pair from scratch</b></summary>
+
+This takes minutes to a
 few hours on one core with 8 GB, and is shown for design 1 (25°, well,
 no drain) and scenario 0:
 
@@ -185,7 +218,12 @@ python run_pit_case_v3.py --population population_main.npz \
 The population can also be rebuilt from its seeds:
 `python pipeline/gen_population_main.py popmain`.
 
+</details>
+
 ## Full reproduction (Slurm cluster)
+
+<details>
+<summary><b>Show the cluster workflow</b></summary>
 
 The study ran as single-core Slurm array jobs, one design–scenario pair
 per task:
@@ -203,7 +241,12 @@ Replace `<PYTHON_ENV>` and `<DEPS_DIR>` in the job scripts by your
 Python environment and an optional extra site directory. The main
 study used about 4300 core-hours.
 
+</details>
+
 ## Results to scripts
+
+<details>
+<summary><b>Which script produces which result</b></summary>
 
 | Result | Script | Data (`$DATA_DIR/...`) |
 |---|---|---|
@@ -217,7 +260,12 @@ study used about 4300 core-hours.
 | Statistics in the text | `figures/stats/*.py`, `pipeline/paper_stats/` | `figures/data_paper_stats/` |
 | Verification (manufactured solution, mesh study) | `verification/*.py` | `data/verification/` |
 
+</details>
+
 ## Software
+
+<details>
+<summary><b>Versions used for the published results</b></summary>
 
 The cluster runs used Python 3.11.18, NumPy 2.4.6, SciPy 1.17.1,
 Clarabel 0.11.1, Shapely 2.1.2, triangle 20250106 (mesh generation),
@@ -225,10 +273,16 @@ pandas 3.1.1 and Matplotlib 3.10.9. The
 figures and the local verification used Python 3.9.13, NumPy 1.26.4,
 SciPy 1.10.0, pandas 2.1.3, Matplotlib 3.5.3 and Clarabel 0.11.1.
 
+</details>
+
 ## Citation
 
 The article describing the method is in preparation. Until it appears,
-please cite the code and data record:
+please cite the code and data record
+([10.5281/zenodo.25116109](https://doi.org/10.5281/zenodo.25116109)).
+
+<details>
+<summary><b>BibTeX</b></summary>
 
 ```bibtex
 @misc{kouadio2026certified,
@@ -244,6 +298,8 @@ please cite the code and data record:
   url       = {https://doi.org/10.5281/zenodo.25116109}
 }
 ```
+
+</details>
 
 GitHub also reads [`CITATION.cff`](CITATION.cff) ("Cite this repository").
 
