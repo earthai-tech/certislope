@@ -289,8 +289,8 @@ please cite the code and data record
   author    = {Kouadio, Kouao Laurent and Koffi, Berenger and
                N'Dri, Koffi Alexis and Okaingni, Jean-Claude and
                Gnoleba, Serge Pac{\^o}me D{\'e}guine},
-  title     = {Certified chance-constrained design of open-pit slopes
-               using limit-analysis bounds: code and data},
+  title     = {{CertiSlope} data: certified chance-constrained design
+               of open-pit slopes with rigorous limit-analysis bounds},
   year      = {2026},
   publisher = {Zenodo},
   version   = {1.0},

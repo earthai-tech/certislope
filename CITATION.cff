@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Certified chance-constrained design of open-pit slopes using limit-analysis bounds: code and data"
+title: "CertiSlope data: certified chance-constrained design of open-pit slopes with rigorous limit-analysis bounds"
 version: "1.0"
 date-released: "2026-12-12"
 doi: "10.5281/zenodo.25116109"
